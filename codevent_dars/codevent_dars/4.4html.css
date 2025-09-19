@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    color: darkblue;
+    font-size: larger;
+    font-size: 60px;
+}
+h2{
+    text-align-last: auto;
+    color: darkred;
+    font-size: 30px;
+}
+p{
+    font-size: 20px;
+    color: brown;
+    text-align: center;
+}
+span{
+    font-size: 40px;
+    color: blue;
+
+}
